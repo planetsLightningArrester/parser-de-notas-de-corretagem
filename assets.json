@@ -36061,6 +36061,17 @@
     "o": [
       {
         "a": "BRCAMLACNOR3",
+        "b": "08/12/2026",
+        "c": "0,19057602607",
+        "d": "3º Trimestre/2025",
+        "e": "16/12/2025",
+        "f": "BRCAMLACNOR3",
+        "g": "DIVIDENDO",
+        "h": "30/11/2026",
+        "i": ""
+      },
+      {
+        "a": "BRCAMLACNOR3",
         "b": "09/09/2026",
         "c": "0,07329847156",
         "d": "3º Trimestre/2025",
@@ -43580,6 +43591,24 @@
     "c": "CENTRAL FOT. CENT SORTE 22 SPE LTDA.",
     "d": "CENT CENT",
     "e": "47853438000186",
+    "f": "99",
+    "g": "",
+    "h": "31/12/9999",
+    "i": "A",
+    "j": "Não Classificados",
+    "k": "Not Classified",
+    "l": "7",
+    "m": "",
+    "n": [],
+    "o": [],
+    "p": []
+  },
+  {
+    "a": "918096",
+    "b": "CENO",
+    "c": "CENTRAIS ELETRICAS DO NORDESTE S.A. - CENE",
+    "d": "CENTRA ELETR",
+    "e": "66666519000111",
     "f": "99",
     "g": "",
     "h": "31/12/9999",
@@ -51277,6 +51306,28 @@
       }
     ],
     "o": [
+      {
+        "a": "BRCPLEACNOR8",
+        "b": "23/12/2026",
+        "c": "0,16834337873",
+        "d": "1º Semestre/2026",
+        "e": "18/11/2026",
+        "f": "BRCPLEACNOR8",
+        "g": "JRS CAP PROPRIO",
+        "h": "30/11/2026",
+        "i": ""
+      },
+      {
+        "a": "BRCPLEACNOR8",
+        "b": "31/12/9999",
+        "c": "0,12491078702",
+        "d": "1º Semestre/2026",
+        "e": "18/11/2026",
+        "f": "BRCPLEACNOR8",
+        "g": "JRS CAP PROPRIO",
+        "h": "30/11/2026",
+        "i": ""
+      },
       {
         "a": "BRCPLEACNOR8",
         "b": "30/09/2026",
@@ -260673,6 +260724,28 @@
     "o": [
       {
         "a": "BRITSAACNOR0",
+        "b": "04/01/2027",
+        "c": "0,02424250000",
+        "d": "4º Trimestre/2026",
+        "e": "09/02/2026",
+        "f": "BRITSAACNOR0",
+        "g": "JRS CAP PROPRIO",
+        "h": "30/11/2026",
+        "i": ""
+      },
+      {
+        "a": "BRITSAACNPR7",
+        "b": "04/01/2027",
+        "c": "0,02424250000",
+        "d": "4º Trimestre/2026",
+        "e": "09/02/2026",
+        "f": "BRITSAACNPR7",
+        "g": "JRS CAP PROPRIO",
+        "h": "30/11/2026",
+        "i": ""
+      },
+      {
+        "a": "BRITSAACNOR0",
         "b": "01/10/2026",
         "c": "0,02424250000",
         "d": "3º Trimestre/2026",
@@ -262222,6 +262295,28 @@
       }
     ],
     "o": [
+      {
+        "a": "BRITUBACNOR4",
+        "b": "04/01/2027",
+        "c": "0,01818200000",
+        "d": "Mensal/2026",
+        "e": "09/12/2025",
+        "f": "BRITUBACNOR4",
+        "g": "JRS CAP PROPRIO",
+        "h": "30/11/2026",
+        "i": ""
+      },
+      {
+        "a": "BRITUBACNPR1",
+        "b": "04/01/2027",
+        "c": "0,01818200000",
+        "d": "Mensal/2026",
+        "e": "09/12/2025",
+        "f": "BRITUBACNPR1",
+        "g": "JRS CAP PROPRIO",
+        "h": "30/11/2026",
+        "i": ""
+      },
       {
         "a": "BRITUBACNOR4",
         "b": "01/12/2026",
@@ -264713,6 +264808,17 @@
     "m": "NM",
     "n": [],
     "o": [
+      {
+        "a": "BRJHSFACNOR2",
+        "b": "09/12/2026",
+        "c": "0,06915633960",
+        "d": "Anual/2025",
+        "e": "19/12/2025",
+        "f": "BRJHSFACNOR2",
+        "g": "DIVIDENDO",
+        "h": "30/11/2026",
+        "i": ""
+      },
       {
         "a": "BRJHSFACNOR2",
         "b": "09/11/2026",
@@ -323983,6 +324089,24 @@
     "p": []
   },
   {
+    "a": "918095",
+    "b": "TAGE",
+    "c": "TERMOAGRESTE S.A.",
+    "d": "TERMOAGRESTE",
+    "e": "54957489000113",
+    "f": "99",
+    "g": "",
+    "h": "31/12/9999",
+    "i": "A",
+    "j": "Não Classificados",
+    "k": "Not Classified",
+    "l": "7",
+    "m": "",
+    "n": [],
+    "o": [],
+    "p": []
+  },
+  {
     "a": "19852",
     "b": "TMPE",
     "c": "TERMOPERNAMBUCO S.A.",
@@ -331091,6 +331215,24 @@
     "p": []
   },
   {
+    "a": "918097",
+    "b": "USLD",
+    "c": "USINA DE ENERGIA FOTOVOLTAICA PEDRO LEOPOLDO 2 S.A",
+    "d": "USINA 2",
+    "e": "48194529000110",
+    "f": "99",
+    "g": "",
+    "h": "31/12/9999",
+    "i": "A",
+    "j": "Não Classificados",
+    "k": "Not Classified",
+    "l": "7",
+    "m": "",
+    "n": [],
+    "o": [],
+    "p": []
+  },
+  {
     "a": "900226",
     "b": "UASR",
     "c": "USINA SOLAR ARINOS 18 SPE S.A",
@@ -331132,6 +331274,24 @@
     "c": "USINA BROMELIA SPE S.A",
     "d": "USINA BROMEL",
     "e": "50513730000164",
+    "f": "99",
+    "g": "",
+    "h": "31/12/9999",
+    "i": "A",
+    "j": "Não Classificados",
+    "k": "Not Classified",
+    "l": "7",
+    "m": "",
+    "n": [],
+    "o": [],
+    "p": []
+  },
+  {
+    "a": "918098",
+    "b": "USLF",
+    "c": "USINA DE ENERGIA FOTOVOLTAICA PEDRO LEOPOLDO I S.A",
+    "d": "USINA ENER",
+    "e": "48194615000122",
     "f": "99",
     "g": "",
     "h": "31/12/9999",
