@@ -16715,6 +16715,28 @@
     "o": [
       {
         "a": "BRBEESACNOR9",
+        "b": "21/12/2026",
+        "c": "0,07653609261",
+        "d": "4º Trimestre/2026",
+        "e": "30/11/2026",
+        "f": "BRBEESACNOR9",
+        "g": "JRS CAP PROPRIO",
+        "h": "03/12/2026",
+        "i": ""
+      },
+      {
+        "a": "BRBEESACNPR6",
+        "b": "21/12/2026",
+        "c": "0,07653609261",
+        "d": "4º Trimestre/2026",
+        "e": "30/11/2026",
+        "f": "BRBEESACNPR6",
+        "g": "JRS CAP PROPRIO",
+        "h": "03/12/2026",
+        "i": ""
+      },
+      {
+        "a": "BRBEESACNOR9",
         "b": "04/01/2027",
         "c": "0,02877663509",
         "d": "Mensal/2026",
@@ -21752,10 +21774,10 @@
   {
     "a": "904789",
     "b": "LDCS",
-    "c": "BIOSEV BIOENERGIA S/A",
+    "c": "RAIZEN CENTRO-SUL PAULISTA S.A",
     "d": "BIOSEVDIS",
     "e": "49213747011828",
-    "f": "1",
+    "f": "99",
     "g": "",
     "h": "31/12/9999",
     "i": "A",
@@ -54252,7 +54274,7 @@
     "b": "CPRE",
     "c": "CPFL ENERGIAS RENOVÁVEIS S.A.",
     "d": "CPFL RENOVAV",
-    "e": "8439659000150",
+    "e": "08439659000150",
     "f": "8",
     "g": "",
     "h": "12/08/2008",
@@ -67852,6 +67874,17 @@
       }
     ],
     "o": [
+      {
+        "a": "BREQTLACNOR0",
+        "b": "29/12/2027",
+        "c": "0,23000000000",
+        "d": "Anual/2026",
+        "e": "30/11/2026",
+        "f": "BREQTLACNOR0",
+        "g": "JRS CAP PROPRIO",
+        "h": "03/12/2026",
+        "i": ""
+      },
       {
         "a": "BREQTLACNOR0",
         "b": "30/12/2026",
@@ -243292,6 +243325,17 @@
     "o": [
       {
         "a": "BRFLRYACNOR5",
+        "b": "31/03/2027",
+        "c": "0,32050693833",
+        "d": "Anual/2026",
+        "e": "30/11/2026",
+        "f": "BRFLRYACNOR5",
+        "g": "JRS CAP PROPRIO",
+        "h": "03/12/2026",
+        "i": ""
+      },
+      {
+        "a": "BRFLRYACNOR5",
         "b": "28/09/2026",
         "c": "0,40073265756",
         "d": "Anual/2026",
@@ -259316,6 +259360,24 @@
     "c": "IPANEMA INDUSTRIA DE PRODUTOS VETERINARIOS LTDA",
     "d": "IPANEMA INDU",
     "e": "64687015000152",
+    "f": "99",
+    "g": "",
+    "h": "31/12/9999",
+    "i": "A",
+    "j": "Não Classificados",
+    "k": "Not Classified",
+    "l": "7",
+    "m": "",
+    "n": [],
+    "o": [],
+    "p": []
+  },
+  {
+    "a": "918103",
+    "b": "IPEB",
+    "c": "IPE BRASILEIRO PARTICIPACOES LTDA",
+    "d": "IPE BRAS",
+    "e": "51655910000143",
     "f": "99",
     "g": "",
     "h": "31/12/9999",
@@ -303508,10 +303570,10 @@
   {
     "a": "912337",
     "b": "RCLG",
-    "c": "REC LOG 411 S.A..",
+    "c": "BPGL5 CAMPO GRANDE EMPREENDIMENTOS E PARTICIPACOES",
     "d": "REC LOG 411",
-    "e": "7964913000177",
-    "f": "1",
+    "e": "07964913000177",
+    "f": "99",
     "g": "",
     "h": "31/12/9999",
     "i": "A",
@@ -306277,6 +306339,39 @@
     "m": "",
     "n": [],
     "o": [
+      {
+        "a": "BRRBNSACNOR2",
+        "b": "31/12/2029",
+        "c": "0,01801414240",
+        "d": "Anual/2026",
+        "e": "30/11/2026",
+        "f": "BRRBNSACNOR2",
+        "g": "JRS CAP PROPRIO",
+        "h": "03/12/2026",
+        "i": ""
+      },
+      {
+        "a": "BRRBNSACNPR9",
+        "b": "31/12/2029",
+        "c": "0,01801414240",
+        "d": "Anual/2026",
+        "e": "30/11/2026",
+        "f": "BRRBNSACNPR9",
+        "g": "JRS CAP PROPRIO",
+        "h": "03/12/2026",
+        "i": ""
+      },
+      {
+        "a": "BRRBNSCDAM14",
+        "b": "31/12/2029",
+        "c": "0,05404242719",
+        "d": "Anual/2026",
+        "e": "30/11/2026",
+        "f": "BRRBNSCDAM14",
+        "g": "JRS CAP PROPRIO",
+        "h": "03/12/2026",
+        "i": ""
+      },
       {
         "a": "BRRBNSACNOR2",
         "b": "31/12/2030",
@@ -313354,6 +313449,24 @@
     "c": "SEB SISTEMA EDUCACIONAL BRASILEIRO S.A.",
     "d": "SEB EDUCA BR",
     "e": "56012628000161",
+    "f": "99",
+    "g": "",
+    "h": "31/12/9999",
+    "i": "A",
+    "j": "Não Classificados",
+    "k": "Not Classified",
+    "l": "7",
+    "m": "",
+    "n": [],
+    "o": [],
+    "p": []
+  },
+  {
+    "a": "918102",
+    "b": "SESS",
+    "c": "SECURITIZADORA SC SA",
+    "d": "SEC SC",
+    "e": "69962785000180",
     "f": "99",
     "g": "",
     "h": "31/12/9999",
