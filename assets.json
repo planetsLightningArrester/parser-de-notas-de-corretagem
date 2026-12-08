@@ -617,6 +617,24 @@
     "p": []
   },
   {
+    "a": "918108",
+    "b": "ABPL",
+    "c": "A A CAVALCA ADMINISTRACAO DE BENS PROPRIOS E PARTI",
+    "d": "A A CAVALCA",
+    "e": "01569232000128",
+    "f": "99",
+    "g": "",
+    "h": "31/12/9999",
+    "i": "A",
+    "j": "Não Classificados",
+    "k": "Not Classified",
+    "l": "7",
+    "m": "",
+    "n": [],
+    "o": [],
+    "p": []
+  },
+  {
     "a": "912341",
     "b": "CYAR",
     "c": "AMBIENTAL CEARA 1 SPE S.A.",
@@ -67887,6 +67905,17 @@
       },
       {
         "a": "BREQTLACNOR0",
+        "b": "11/12/2026",
+        "c": "0,13329262950",
+        "d": "Complementar/2025",
+        "e": "22/12/2025",
+        "f": "BREQTLACNOR0",
+        "g": "JRS CAP PROPRIO",
+        "h": "29/12/2025",
+        "i": ""
+      },
+      {
+        "a": "BREQTLACNOR0",
         "b": "30/12/2026",
         "c": "0,13329262950",
         "d": "Complementar/2025",
@@ -68245,10 +68274,10 @@
   {
     "a": "910612",
     "b": "EREN",
-    "c": "EREN DRACENA PARTICIPAÇÕES S.A.",
+    "c": "TOTALENERGIES DRACENA PARTICIPACOES S.A.",
     "d": "EREN DRACENA",
     "e": "30017051000197",
-    "f": "1",
+    "f": "99",
     "g": "",
     "h": "31/12/9999",
     "i": "A",
@@ -268502,6 +268531,24 @@
     ]
   },
   {
+    "a": "918107",
+    "b": "KLEU",
+    "c": "KLEUREN PARTICIPACOES S.A.",
+    "d": "KLEUREN",
+    "e": "66894617000106",
+    "f": "99",
+    "g": "",
+    "h": "31/12/9999",
+    "i": "A",
+    "j": "Não Classificados",
+    "k": "Not Classified",
+    "l": "7",
+    "m": "",
+    "n": [],
+    "o": [],
+    "p": []
+  },
+  {
     "a": "918044",
     "b": "KRCT",
     "c": "KOFRE REPRESENTACAO E COMERCIO DE TELECOMUNICACOES",
@@ -294196,6 +294243,28 @@
     "o": [
       {
         "a": "BRPETRACNOR9",
+        "b": "23/12/2026",
+        "c": "1,21035949000",
+        "d": "Anual/2026",
+        "e": "23/11/2026",
+        "f": "BRPETRACNOR9",
+        "g": "DIVIDENDO",
+        "h": "07/12/2026",
+        "i": ""
+      },
+      {
+        "a": "BRPETRACNPR6",
+        "b": "23/12/2026",
+        "c": "1,21035949000",
+        "d": "Anual/2026",
+        "e": "23/11/2026",
+        "f": "BRPETRACNPR6",
+        "g": "DIVIDENDO",
+        "h": "07/12/2026",
+        "i": ""
+      },
+      {
+        "a": "BRPETRACNOR9",
         "b": "21/12/2026",
         "c": "0,47156696000",
         "d": "Anual/2026",
@@ -319349,6 +319418,17 @@
       }
     ],
     "o": [
+      {
+        "a": "BRSUZBACNOR0",
+        "b": "16/12/2026",
+        "c": "0,00455231000",
+        "d": "Complementar/2025",
+        "e": "23/04/2026",
+        "f": "BRSUZBACNOR0",
+        "g": "DIVIDENDO",
+        "h": "29/04/2026",
+        "i": ""
+      },
       {
         "a": "BRSUZBACNOR0",
         "b": "31/12/2026",
