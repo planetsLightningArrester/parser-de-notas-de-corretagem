@@ -10855,6 +10855,24 @@
     "p": []
   },
   {
+    "a": "918109",
+    "b": "APON",
+    "c": "APOENA ENERGIA S.A.",
+    "d": "APOENA",
+    "e": "66488273000135",
+    "f": "99",
+    "g": "",
+    "h": "31/12/9999",
+    "i": "A",
+    "j": "Não Classificados",
+    "k": "Not Classified",
+    "l": "7",
+    "m": "",
+    "n": [],
+    "o": [],
+    "p": []
+  },
+  {
     "a": "914531",
     "b": "APOL",
     "c": "APOLLO 17 PARTICIPACOES S.A",
@@ -13393,6 +13411,15 @@
     "l": "1",
     "m": "NM",
     "n": [
+      {
+        "a": "",
+        "b": "100,00000000000",
+        "c": "26/11/2026",
+        "d": "BRAXIAA14PC3",
+        "e": "RESG TOTAL RV",
+        "f": "08/12/2026",
+        "g": ""
+      },
       {
         "a": "",
         "b": "100,00000000000",
@@ -245277,6 +245304,24 @@
     "p": []
   },
   {
+    "a": "918111",
+    "b": "PTNE",
+    "c": "G5 PARTNERS CONSULTORIA E PARTICIPACOES LTDA.",
+    "d": "G5 PARTN",
+    "e": "08696063000136",
+    "f": "99",
+    "g": "",
+    "h": "31/12/9999",
+    "i": "A",
+    "j": "Não Classificados",
+    "k": "Not Classified",
+    "l": "7",
+    "m": "",
+    "n": [],
+    "o": [],
+    "p": []
+  },
+  {
     "a": "917872",
     "b": "TBGB",
     "c": "TRANSPORTADORA BRASILEIRA GASODUTO BOLIVIA-BRASIL",
@@ -251031,6 +251076,24 @@
     "d": "GUARACIABA",
     "e": "15286437000100",
     "f": "1",
+    "g": "",
+    "h": "31/12/9999",
+    "i": "A",
+    "j": "Não Classificados",
+    "k": "Not Classified",
+    "l": "7",
+    "m": "",
+    "n": [],
+    "o": [],
+    "p": []
+  },
+  {
+    "a": "918110",
+    "b": "GURA",
+    "c": "GUARANI ENERGIA S.A.",
+    "d": "GUARANI",
+    "e": "66488451000128",
+    "f": "99",
     "g": "",
     "h": "31/12/9999",
     "i": "A",
