@@ -2989,7 +2989,7 @@
     "o": [
       {
         "a": "BRAFLTACNOR1",
-        "b": "31/12/2026",
+        "b": "22/12/2026",
         "c": "0,15851704140",
         "d": "Complementar/2026",
         "e": "21/07/2026",
@@ -3001,12 +3001,45 @@
       {
         "a": "BRAFLTACNOR1",
         "b": "31/12/2026",
+        "c": "0,15851704140",
+        "d": "Complementar/2026",
+        "e": "21/07/2026",
+        "f": "BRAFLTACNOR1",
+        "g": "DIVIDENDO",
+        "h": "24/07/2026",
+        "i": ""
+      },
+      {
+        "a": "BRAFLTACNOR1",
+        "b": "22/12/2026",
         "c": "0,15347619950",
         "d": "1º Semestre/2026",
         "e": "19/06/2026",
         "f": "BRAFLTACNOR1",
         "g": "JRS CAP PROPRIO",
         "h": "24/06/2026",
+        "i": ""
+      },
+      {
+        "a": "BRAFLTACNOR1",
+        "b": "31/12/2026",
+        "c": "0,15347619950",
+        "d": "1º Semestre/2026",
+        "e": "19/06/2026",
+        "f": "BRAFLTACNOR1",
+        "g": "JRS CAP PROPRIO",
+        "h": "24/06/2026",
+        "i": ""
+      },
+      {
+        "a": "BRAFLTACNOR1",
+        "b": "22/12/2026",
+        "c": "0,23543632070",
+        "d": "Complementar/2025",
+        "e": "09/04/2026",
+        "f": "BRAFLTACNOR1",
+        "g": "DIVIDENDO",
+        "h": "09/04/2026",
         "i": ""
       },
       {
@@ -13333,7 +13366,7 @@
     "b": "APRB",
     "c": "AUTOPISTA REGIS BITTENCOURT SA",
     "d": "AUTOREGIS",
-    "e": "9336431000106",
+    "e": "09336431000106",
     "f": "8",
     "g": "",
     "h": "01/03/2023",
@@ -19975,6 +20008,28 @@
     "o": [
       {
         "a": "BRBALMACNOR5",
+        "b": "10/12/2027",
+        "c": "1,03030303000",
+        "d": "Anual/2026",
+        "e": "07/12/2026",
+        "f": "BRBALMACNOR5",
+        "g": "JRS CAP PROPRIO",
+        "h": "10/12/2026",
+        "i": ""
+      },
+      {
+        "a": "BRBALMACNPR2",
+        "b": "10/12/2027",
+        "c": "1,03030303000",
+        "d": "Anual/2026",
+        "e": "07/12/2026",
+        "f": "BRBALMACNPR2",
+        "g": "JRS CAP PROPRIO",
+        "h": "10/12/2026",
+        "i": ""
+      },
+      {
+        "a": "BRBALMACNOR5",
         "b": "30/12/2026",
         "c": "0,82000000000",
         "d": "Anual/2025",
@@ -21109,6 +21164,24 @@
     "d": "BELOMONTE",
     "e": "20223016000170",
     "f": "1",
+    "g": "",
+    "h": "31/12/9999",
+    "i": "A",
+    "j": "Não Classificados",
+    "k": "Not Classified",
+    "l": "7",
+    "m": "",
+    "n": [],
+    "o": [],
+    "p": []
+  },
+  {
+    "a": "918119",
+    "b": "BEGR",
+    "c": "BEM GERACAO S.A.",
+    "d": "BEM GER",
+    "e": "68099114000174",
+    "f": "99",
     "g": "",
     "h": "31/12/9999",
     "i": "A",
@@ -24045,6 +24118,24 @@
     "j": "Não Classificados",
     "k": "Not Classified",
     "l": "1",
+    "m": "",
+    "n": [],
+    "o": [],
+    "p": []
+  },
+  {
+    "a": "918115",
+    "b": "BWTR",
+    "c": "BLUEWAY TRADING IMPORTACAO E EXPORTACAO S.A.",
+    "d": "BLUEWAY",
+    "e": "04958554000157",
+    "f": "99",
+    "g": "",
+    "h": "31/12/9999",
+    "i": "A",
+    "j": "Não Classificados",
+    "k": "Not Classified",
+    "l": "7",
     "m": "",
     "n": [],
     "o": [],
@@ -44115,6 +44206,24 @@
     "p": []
   },
   {
+    "a": "918118",
+    "b": "CESM",
+    "c": "COMPANHIA DE SANEAMENTO MUNICIPAL - CESAMA",
+    "d": "CESAMA",
+    "e": "21572243000174",
+    "f": "99",
+    "g": "",
+    "h": "31/12/9999",
+    "i": "A",
+    "j": "Não Classificados",
+    "k": "Not Classified",
+    "l": "7",
+    "m": "",
+    "n": [],
+    "o": [],
+    "p": []
+  },
+  {
     "a": "2577",
     "b": "CESP",
     "c": "CESP - CIA ENERGETICA DE SAO PAULO",
@@ -46175,6 +46284,39 @@
     "o": [
       {
         "a": "BRCEEBACNOR3",
+        "b": "22/12/2026",
+        "c": "0,49706356830",
+        "d": "3º Trimestre/2026",
+        "e": "18/09/2026",
+        "f": "BRCEEBACNOR3",
+        "g": "JRS CAP PROPRIO",
+        "h": "23/09/2026",
+        "i": ""
+      },
+      {
+        "a": "BRCEEBACNPA6",
+        "b": "22/12/2026",
+        "c": "0,49706356830",
+        "d": "3º Trimestre/2026",
+        "e": "18/09/2026",
+        "f": "BRCEEBACNPA6",
+        "g": "JRS CAP PROPRIO",
+        "h": "23/09/2026",
+        "i": ""
+      },
+      {
+        "a": "BRCEEBACNPB4",
+        "b": "22/12/2026",
+        "c": "0,54676992510",
+        "d": "3º Trimestre/2026",
+        "e": "18/09/2026",
+        "f": "BRCEEBACNPB4",
+        "g": "JRS CAP PROPRIO",
+        "h": "23/09/2026",
+        "i": ""
+      },
+      {
+        "a": "BRCEEBACNOR3",
         "b": "31/12/2026",
         "c": "0,49706356830",
         "d": "3º Trimestre/2026",
@@ -46204,6 +46346,39 @@
         "f": "BRCEEBACNPB4",
         "g": "JRS CAP PROPRIO",
         "h": "23/09/2026",
+        "i": ""
+      },
+      {
+        "a": "BRCEEBACNOR3",
+        "b": "22/12/2026",
+        "c": "0,49647551550",
+        "d": "2º Trimestre/2026",
+        "e": "19/06/2026",
+        "f": "BRCEEBACNOR3",
+        "g": "JRS CAP PROPRIO",
+        "h": "24/06/2026",
+        "i": ""
+      },
+      {
+        "a": "BRCEEBACNPA6",
+        "b": "22/12/2026",
+        "c": "0,49647551550",
+        "d": "2º Trimestre/2026",
+        "e": "19/06/2026",
+        "f": "BRCEEBACNPA6",
+        "g": "JRS CAP PROPRIO",
+        "h": "24/06/2026",
+        "i": ""
+      },
+      {
+        "a": "BRCEEBACNPB4",
+        "b": "22/12/2026",
+        "c": "0,54612306710",
+        "d": "2º Trimestre/2026",
+        "e": "19/06/2026",
+        "f": "BRCEEBACNPB4",
+        "g": "JRS CAP PROPRIO",
+        "h": "24/06/2026",
         "i": ""
       },
       {
@@ -46241,6 +46416,39 @@
       },
       {
         "a": "BRCEEBACNOR3",
+        "b": "22/12/2026",
+        "c": "0,49973754380",
+        "d": "1º Trimestre/2026",
+        "e": "05/03/2026",
+        "f": "BRCEEBACNOR3",
+        "g": "JRS CAP PROPRIO",
+        "h": "10/03/2026",
+        "i": ""
+      },
+      {
+        "a": "BRCEEBACNPA6",
+        "b": "22/12/2026",
+        "c": "0,49973754380",
+        "d": "1º Trimestre/2026",
+        "e": "05/03/2026",
+        "f": "BRCEEBACNPA6",
+        "g": "JRS CAP PROPRIO",
+        "h": "10/03/2026",
+        "i": ""
+      },
+      {
+        "a": "BRCEEBACNPB4",
+        "b": "22/12/2026",
+        "c": "0,54971129820",
+        "d": "1º Trimestre/2026",
+        "e": "05/03/2026",
+        "f": "BRCEEBACNPB4",
+        "g": "JRS CAP PROPRIO",
+        "h": "10/03/2026",
+        "i": ""
+      },
+      {
+        "a": "BRCEEBACNOR3",
         "b": "31/12/2026",
         "c": "0,49973754380",
         "d": "1º Trimestre/2026",
@@ -46270,6 +46478,39 @@
         "f": "BRCEEBACNPB4",
         "g": "JRS CAP PROPRIO",
         "h": "10/03/2026",
+        "i": ""
+      },
+      {
+        "a": "BRCEEBACNOR3",
+        "b": "22/12/2026",
+        "c": "0,44906515320",
+        "d": "4º Trimestre/2025",
+        "e": "19/12/2025",
+        "f": "BRCEEBACNOR3",
+        "g": "JRS CAP PROPRIO",
+        "h": "30/12/2025",
+        "i": ""
+      },
+      {
+        "a": "BRCEEBACNPA6",
+        "b": "22/12/2026",
+        "c": "0,44906515320",
+        "d": "4º Trimestre/2025",
+        "e": "19/12/2025",
+        "f": "BRCEEBACNPA6",
+        "g": "JRS CAP PROPRIO",
+        "h": "30/12/2025",
+        "i": ""
+      },
+      {
+        "a": "BRCEEBACNPB4",
+        "b": "22/12/2026",
+        "c": "0,49397166850",
+        "d": "4º Trimestre/2025",
+        "e": "19/12/2025",
+        "f": "BRCEEBACNPB4",
+        "g": "JRS CAP PROPRIO",
+        "h": "30/12/2025",
         "i": ""
       },
       {
@@ -61088,6 +61329,28 @@
       }
     ],
     "o": [
+      {
+        "a": "BREKTRACNOR0",
+        "b": "22/12/2026",
+        "c": "0,12592481440",
+        "d": "3º Trimestre/2026",
+        "e": "18/09/2026",
+        "f": "BREKTRACNOR0",
+        "g": "JRS CAP PROPRIO",
+        "h": "23/09/2026",
+        "i": ""
+      },
+      {
+        "a": "BREKTRACNPR7",
+        "b": "22/12/2026",
+        "c": "0,13851729580",
+        "d": "3º Trimestre/2026",
+        "e": "18/09/2026",
+        "f": "BREKTRACNPR7",
+        "g": "JRS CAP PROPRIO",
+        "h": "23/09/2026",
+        "i": ""
+      },
       {
         "a": "BREKTRACNOR0",
         "b": "31/12/2026",
@@ -244089,6 +244352,24 @@
     "p": []
   },
   {
+    "a": "918117",
+    "b": "USFP",
+    "c": "USINA DE ENERGIA FOTOVOLTAICA SERIEMAS SPE S.A.",
+    "d": "FOTOVOLTA",
+    "e": "42361820000159",
+    "f": "99",
+    "g": "",
+    "h": "31/12/9999",
+    "i": "A",
+    "j": "Não Classificados",
+    "k": "Not Classified",
+    "l": "7",
+    "m": "",
+    "n": [],
+    "o": [],
+    "p": []
+  },
+  {
     "a": "912139",
     "b": "SPIV",
     "c": "CENTRAL FOTOVOLTAICA SAO PEDRO IV S/A",
@@ -251121,6 +251402,24 @@
     "p": []
   },
   {
+    "a": "918116",
+    "b": "GSTN",
+    "c": "GUAPORE SUL TRANSMISSORA DE ENERGIA S.A",
+    "d": "GUAPORE SUL",
+    "e": "63808670000159",
+    "f": "99",
+    "g": "",
+    "h": "31/12/9999",
+    "i": "A",
+    "j": "Não Classificados",
+    "k": "Not Classified",
+    "l": "7",
+    "m": "",
+    "n": [],
+    "o": [],
+    "p": []
+  },
+  {
     "a": "908624",
     "b": "TPSU",
     "c": "GUARACIABA TRANSMISSORA DE ENERGIA TP SUL SA",
@@ -254454,6 +254753,17 @@
         "f": "BRHYPEACNOR0",
         "g": "JRS CAP PROPRIO",
         "h": "31/03/2026",
+        "i": ""
+      },
+      {
+        "a": "BRHYPEACNOR0",
+        "b": "15/12/2026",
+        "c": "0,29250000000",
+        "d": "4º Trimestre/2025",
+        "e": "11/12/2025",
+        "f": "BRHYPEACNOR0",
+        "g": "JRS CAP PROPRIO",
+        "h": "26/12/2025",
         "i": ""
       },
       {
@@ -258357,6 +258667,24 @@
     "p": []
   },
   {
+    "a": "918122",
+    "b": "INCA",
+    "c": "INTEGRADA COOPERATIVA AGROINDUSTRIAL",
+    "d": "INTEGRADA",
+    "e": "00993264000193",
+    "f": "99",
+    "g": "",
+    "h": "31/12/9999",
+    "i": "A",
+    "j": "Não Classificados",
+    "k": "Not Classified",
+    "l": "7",
+    "m": "",
+    "n": [],
+    "o": [],
+    "p": []
+  },
+  {
     "a": "910349",
     "b": "ITGT",
     "c": "INTEGRAÇÃO TRANSMISSORA DE ENERGIA S.A",
@@ -260261,6 +260589,28 @@
     "m": "N1",
     "n": [],
     "o": [
+      {
+        "a": "BRISAEACNOR2",
+        "b": "22/12/2026",
+        "c": "0,30257500000",
+        "d": "Anual/2026",
+        "e": "07/12/2026",
+        "f": "BRISAEACNOR2",
+        "g": "JRS CAP PROPRIO",
+        "h": "10/12/2026",
+        "i": ""
+      },
+      {
+        "a": "BRISAEACNPR9",
+        "b": "22/12/2026",
+        "c": "0,30257500000",
+        "d": "Anual/2026",
+        "e": "07/12/2026",
+        "f": "BRISAEACNPR9",
+        "g": "JRS CAP PROPRIO",
+        "h": "10/12/2026",
+        "i": ""
+      },
       {
         "a": "BRISAEACNOR2",
         "b": "07/12/2026",
@@ -307899,6 +308249,17 @@
       },
       {
         "a": "BRROMIACNOR8",
+        "b": "22/12/2026",
+        "c": "0,18000000000",
+        "d": "Complementar/2025",
+        "e": "23/12/2025",
+        "f": "BRROMIACNOR8",
+        "g": "JRS CAP PROPRIO",
+        "h": "30/12/2025",
+        "i": ""
+      },
+      {
+        "a": "BRROMIACNOR8",
         "b": "31/12/2026",
         "c": "0,18000000000",
         "d": "Complementar/2025",
@@ -312967,6 +313328,24 @@
     "d": "SCGIII",
     "e": "15315788000100",
     "f": "1",
+    "g": "",
+    "h": "31/12/9999",
+    "i": "A",
+    "j": "Não Classificados",
+    "k": "Not Classified",
+    "l": "7",
+    "m": "",
+    "n": [],
+    "o": [],
+    "p": []
+  },
+  {
+    "a": "918123",
+    "b": "MESH",
+    "c": "METALURGICA SCHADEK LTDA",
+    "d": "SCHADEK",
+    "e": "60851417000190",
+    "f": "99",
     "g": "",
     "h": "31/12/9999",
     "i": "A",
@@ -328644,11 +329023,11 @@
     "p": []
   },
   {
-    "a": "918112",
-    "b": "TUMM",
-    "c": "TURIM 21 INVESTIMENTOS LTDA",
+    "a": "918074",
+    "b": "TRLV",
+    "c": "TRV XLVII SECURITIZADORA DE CREDITOS MERCANTIS S A",
     "d": "TRV XLVII",
-    "e": "04686893000121",
+    "e": "69290053000190",
     "f": "99",
     "g": "",
     "h": "31/12/9999",
@@ -329065,6 +329444,24 @@
     "j": "Não Classificados",
     "k": "Not Classified",
     "l": "1",
+    "m": "",
+    "n": [],
+    "o": [],
+    "p": []
+  },
+  {
+    "a": "918112",
+    "b": "TUMM",
+    "c": "TURIM 21 INVESTIMENTOS LTDA",
+    "d": "TURIM",
+    "e": "04686893000121",
+    "f": "99",
+    "g": "",
+    "h": "31/12/9999",
+    "i": "A",
+    "j": "Não Classificados",
+    "k": "Not Classified",
+    "l": "7",
     "m": "",
     "n": [],
     "o": [],
@@ -335618,6 +336015,24 @@
     "c": "COLEGIO VIMASA S.A",
     "d": "VIMASA",
     "e": "19213316000190",
+    "f": "99",
+    "g": "",
+    "h": "31/12/9999",
+    "i": "A",
+    "j": "Não Classificados",
+    "k": "Not Classified",
+    "l": "7",
+    "m": "",
+    "n": [],
+    "o": [],
+    "p": []
+  },
+  {
+    "a": "918120",
+    "b": "SLTN",
+    "c": "VINICOLA SALTON S.A.",
+    "d": "VIN SALTON",
+    "e": "87547428000137",
     "f": "99",
     "g": "",
     "h": "31/12/9999",
